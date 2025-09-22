@@ -1,6 +1,6 @@
 /*
 File name: ch3ex6.cpp
-Github URL:
+Github URL: https://github.com/clk2039/ch3ex6.git
 Programmer: Kit Miller
 Date: September 2025
 Requirements: Write a program that adjusts the measurements for ingredients in a recipe
